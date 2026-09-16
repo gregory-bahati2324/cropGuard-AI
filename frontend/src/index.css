@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}
+
+/* Respect reduced-motion preferences across the app's few animations
+   (typing effect, drawer slide, button transitions). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Simple, dependency-free markdown rendering (see components/MarkdownText.tsx) */
+.markdown-body p {
+  margin-bottom: 0.75em;
+  line-height: 1.6;
+}
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+.markdown-body strong {
+  font-weight: 700;
+  color: theme("colors.shamba.700");
+}
+.markdown-body ul {
+  list-style: disc;
+  padding-left: 1.25em;
+  margin-bottom: 0.75em;
+}
+.markdown-body li {
+  margin-bottom: 0.35em;
+  line-height: 1.55;
+}

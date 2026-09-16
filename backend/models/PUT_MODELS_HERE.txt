@@ -1,0 +1,9 @@
+Copy these four files from the training notebook's output here:
+
+  crop_detector.pt
+  maize_disease_detector.pt
+  bean_disease_detector.pt
+  banana_disease_detector.pt
+
+Optionally also copy model_metadata.json (not required by the backend, but
+handy for reference).
