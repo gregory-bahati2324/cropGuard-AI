@@ -1,0 +1,21 @@
+﻿# Frontend
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Machine learning models
+
+# Testing and temporary files
+.pytest_cache/
+.coverage
+.DS_Store
