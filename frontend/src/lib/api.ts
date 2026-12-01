@@ -5,7 +5,7 @@ const TIMEOUT_MS = 20_000;
 // predictLeaf is called far more aggressively by the live detector (roughly
 // once a second) than by a one-off upload, so it gets a shorter timeout —
 // a slow response there should just be skipped, not left hanging.
-const PREDICT_TIMEOUT_MS = 12_000;
+const PREDICT_TIMEOUT_MS = 180_000;
 
 class ApiError extends Error {}
 
